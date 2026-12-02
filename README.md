@@ -1,5 +1,7 @@
 # Personal Planner
 
+![Setup](screenshot.jpeg)
+
 An interactive Flutter planner created for Laboratory Activity 4. The app lets
 the user create a task, choose its priority, review it on a summary screen, and
 mark it as completed.
